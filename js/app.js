@@ -499,7 +499,7 @@
         ['COMMODITY','Oracle Fusion SCM · WMS Cloud · EBS'],
         ['WEIGHT','10+ years, 5+ global rollouts'],
         ['CERTIFICATIONS','Oracle WMS Cloud ×3 (2021–23)'],
-        ['EMAIL','abhishekforever101@gmail.com'],
+        ['EMAIL','abhisheksinha.consulting@gmail.com'],
         ['PHONE','+91 96858 58101'],
         ['STATUS','Available — in transit']
       ],
