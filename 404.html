@@ -1,1 +1,38 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=./"><title>Redirecting…</title></head><body><p>Redirecting to <a href="./">the resume</a>…</p></body></html>
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Location not found — Facility AS-01</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  .lost{min-height:100vh;display:grid;place-items:center;text-align:center;padding:2rem}
+  .lost-inner{max-width:44ch}
+  .lost .stencil{margin-bottom:1.2rem}
+  .lost h1{font-size:clamp(2.4rem,6vw,4rem);margin-bottom:1rem}
+  .lost p{color:var(--ink-2);margin-bottom:1.8rem}
+  .lost-code{
+    display:inline-block;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;
+    background:var(--slab);color:var(--on-slab);padding:.45rem .9rem;border-radius:var(--r-s);
+    margin-bottom:1.6rem;
+  }
+</style>
+</head>
+<body>
+  <div class="hazard-rule"></div>
+  <main class="lost">
+    <div class="lost-inner">
+      <p class="stencil">Facility AS-01 · Inventory query</p>
+      <span class="lost-code">ERR 404 · LOCATION EMPTY</span>
+      <h1>Nothing stored at that location.</h1>
+      <p>The location code you scanned isn't in this facility. Head back to the gate and start from the yard.</p>
+      <a class="btn btn-primary" href="./">Return to the gate</a>
+    </div>
+  </main>
+  <div class="hazard-rule"></div>
+</body>
+</html>
