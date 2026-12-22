@@ -1,0 +1,60 @@
+/* A plain professional CV. No framework, animations or JavaScript. */
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  color: #222;
+  background: #fff;
+  font-size: 16px;
+  line-height: 1.65;
+}
+*,*::before,*::after { box-sizing: border-box; }
+body { margin: 0; }
+.cv { width: min(100% - 48px, 820px); margin: 50px auto 64px; }
+.cv-header { padding: 0 0 26px; border-bottom: 1px solid #dedede; }
+h1,h2,h3,p { margin: 0; }
+h1 { font-size: 32px; line-height: 1.2; font-weight: 650; letter-spacing: -.6px; margin-bottom: 8px; color: #161616; }
+.role { font-size: 16px; font-weight: 500; line-height: 1.55; }
+.location { color: #555; margin-top: 3px; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 5px 0; margin-top: 12px; }
+.contact-links a { display: inline-block; }
+.contact-links a:not(:last-child)::after { content: "/"; color: #aaa; display: inline-block; margin: 0 10px; text-decoration: none; }
+a { color: #126095; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid #126095; outline-offset: 3px; }
+section { margin-top: 28px; }
+section h2 { font-size: 22px; line-height: 1.3; font-weight: 650; letter-spacing: -.25px; padding-bottom: 7px; margin-bottom: 12px; border-bottom: 1px solid #e0e0e0; color: #171717; }
+section p { margin-bottom: 10px; }
+section p:last-child { margin-bottom: 0; }
+article { margin-top: 22px; }
+article:first-of-type { margin-top: 0; }
+h3 { font-size: 16px; line-height: 1.5; font-weight: 650; color: #222; margin-bottom: 2px; }
+h3 a { color: #126095; }
+.detail { color: #444; font-weight: 400; }
+.status { font-style: italic; font-size: 14px; color: #626262; margin-bottom: 6px; }
+ul { margin: 6px 0 8px; padding-left: 23px; }
+li { margin-bottom: 4px; }
+ul:last-child { margin-bottom: 0; }
+.skill-list li { margin-bottom: 7px; }
+strong { font-weight: 650; }
+@media (max-width: 600px) {
+  .cv { width: calc(100% - 36px); margin-top: 28px; margin-bottom: 36px; }
+  h1 { font-size: 28px; }
+  .role { font-size: 15px; }
+  section { margin-top: 24px; }
+  section h2 { font-size: 20px; }
+  h3 { font-size: 16px; }
+  .detail { display: inline; }
+  .contact-links a:not(:last-child)::after { margin: 0 7px; }
+}
+@media print {
+  @page { margin: 16mm 18mm; }
+  :root { font-size: 10.5pt; line-height: 1.45; color: #000; }
+  .cv { width: 100%; margin: 0; }
+  h1 { font-size: 23pt; }
+  section { margin-top: 18px; }
+  section h2 { font-size: 15pt; break-after: avoid; }
+  article { break-inside: avoid; margin-top: 12px; }
+  h3 { font-size: 11pt; break-after: avoid; }
+  .status { font-size: 9.5pt; }
+  .contact-links a { color: #000; }
+}
