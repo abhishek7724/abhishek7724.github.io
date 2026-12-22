@@ -125,8 +125,8 @@
       list:['4 companies live across 6 facilities','Activity-based billing reports','VBCS Mobile and workforce management'],
       tags:['3PL','Multi-company','Mobile'] },
     { loc:'A-03-02', sku:'DIGITAL', qty:'03 YR', title:'Digital build',
-      body:'HTML, CSS, JavaScript, REST APIs, AppSheet and Git — enough hands-on capability to prototype an idea, brief engineers precisely and close small process gaps without a backlog queue.',
-      list:['Browser-based process documentation recorder','AppSheet warehouse operations toolkit','API and automation prototypes'],
+      body:'AI-assisted application engineering, API integrations, cloud deployments and low-code development—grounded in enterprise process expertise and functional validation.',
+      list:['Krivyo process capture and TestOps','FlowStock inventory, WMS and manufacturing','Custom business automation and AI-assisted engineering'],
       tags:['JavaScript','REST','AppSheet','GitHub'] },
     { loc:'A-03-03', sku:'TRAINING', qty:'09 YR', title:'Training & adoption',
       body:'Solution design documents, training material and floor-level sessions — because a correctly configured system that nobody trusts is still a failed go-live.',
@@ -169,7 +169,7 @@
   ];
 
   const PACK_ITEMS = [
-    '10+ years Oracle SCM across Fusion, WMS Cloud and EBS R12',
+    '11+ years Oracle SCM across Fusion, WMS Cloud and EBS R12',
     'Greenfield WMS configuration, not just support',
     'Integration fluency: OIC, OTM, VBCS Mobile, REST',
     'Cutover planning that protects the operating window',
@@ -497,7 +497,7 @@
         ['SHIP FROM','Facility AS-01, Bengaluru'],
         ['SHIP TO','Your transformation programme'],
         ['COMMODITY','Oracle Fusion SCM · WMS Cloud · EBS'],
-        ['WEIGHT','10+ years, 5+ global rollouts'],
+        ['WEIGHT','11+ years, 5+ global rollouts'],
         ['CERTIFICATIONS','Oracle WMS Cloud ×3 (2021–23)'],
         ['EMAIL','abhisheksinha.consulting@gmail.com'],
         ['PHONE','+91 96858 58101'],
